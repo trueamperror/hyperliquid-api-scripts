@@ -1,0 +1,24 @@
+{
+  "comments": "Hyperliquid Configuration - API Keys and Common Settings",
+  "secret_key": "0xYOUR_PRIVATE_KEY_HERE",
+  "account_address": "0xYOUR_WALLET_ADDRESS_HERE",
+  "keystore_path": "",
+  "base_url": "https://api.hyperliquid.xyz",
+  "base_url_testnet": "https://testnet.hyperliquid.xyz",
+  "environment": "mainnet",
+  "skip_ws": false,
+  "timeout": 30,
+  "multi_sig": {
+    "authorized_users": [
+      {
+        "comment": "signer 1",
+        "secret_key": "",
+        "account_address": ""
+      }
+    ]
+  },
+  "common": {
+    "log_level": "INFO",
+    "log_file": "./logs/hyperliquid.log"
+  }
+}
